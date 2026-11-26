@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Olya Oppenheim, PhD — Biomedical Scientist & CV</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0f766e;
+      --accent-light: #f0fdfa;
+      --border: #e2e8f0;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+      background: var(--surface);
+      padding: 3rem;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    }
+
+    header {
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    h1 { font-size: 2.25rem; font-weight: 700; letter-spacing: -0.02em; }
+    .subtitle { font-size: 1.1rem; color: var(--accent); font-weight: 600; margin-top: 0.25rem; }
+
+    .contact-links {
+      margin-top: 0.75rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .contact-links a { color: var(--muted); text-decoration: none; font-weight: 500; }
+    .contact-links a:hover { color: var(--accent); text-decoration: underline; }
+
+    .btn-print {
+      background: var(--text);
+      color: #fff;
+      border: none;
+      padding: 0.55rem 1.1rem;
+      border-radius: 6px;
+      font-size: 0.875rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .btn-print:hover { background: var(--accent); }
+
+    section { margin-bottom: 2.25rem; }
+    h2 {
+      font-size: 1.05rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.4rem;
+      margin-bottom: 1.1rem;
+    }
+
+    .summary p { font-size: 1.02rem; color: #1e293b; }
+
+    .competencies-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 1rem;
+    }
+    .comp-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem;
+    }
+    .comp-card h3 {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+    }
+    .comp-card p { font-size: 0.9rem; color: #334155; }
+
+    .item { margin-bottom: 1.75rem; }
+    .item:last-child { margin-bottom: 0; }
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .item-title { font-weight: 700; font-size: 1.08rem; }
+    .item-org { color: var(--accent); font-weight: 600; }
+    .item-sub { font-size: 0.92rem; color: var(--muted); margin-top: 0.15rem; }
+    .item-date { font-size: 0.875rem; color: var(--muted); font-weight: 500; }
+
+    ul { margin-top: 0.6rem; padding-left: 1.25rem; }
+    li { margin-bottom: 0.4rem; color: #334155; font-size: 0.96rem; }
+    ul ul { margin-top: 0.3rem; margin-bottom: 0.3rem; list-style-type: circle; }
+
+    .pub-journal { font-style: italic; color: var(--muted); }
+    .badge {
+      display: inline-block;
+      background: var(--accent-light);
+      color: var(--accent);
+      border: 1px solid #ccfbf1;
+      padding: 0.15rem 0.6rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-left: 0.4rem;
+    }
+
+    .lang-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+    .lang-tag {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    @media print {
+      body { background: #fff; padding: 0; }
+      .container { box-shadow: none; border: none; padding: 0; }
+      .btn-print { display: none; }
+    }
+
+    @media (max-width: 640px) {
+      .container { padding: 1.5rem; }
+      h1 { font-size: 1.8rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>Olya Oppenheim, PhD</h1>
+        <div class="subtitle">Biomedical Scientist | Developmental Biology | Vascular Development &amp; Disease</div>
+        <div class="contact-links">
+          <span>Berlin, Germany</span>
+          <span>•</span>
+          <a href="mailto:Olya.Oppenheim@gmail.com">Olya.Oppenheim@gmail.com</a>
+          <span>•</span>
+          <span>+49 176 47153768</span>
+          <span>•</span>
+          <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+          <span>•</span>
+          <a href="https://github.com[your-github-username]" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+      <button class="btn-print" onclick="window.print()">Save as PDF</button>
+    </header>
+
+    <section class="summary">
+      <h2>Summary</h2>
+      <p>
+        Biomedical scientist with an academic foundation in developmental biology and extensive experience in translational disease modeling, bridging high-dimensional omics data with complex cellular and imaging outputs. Proven track record of translating multi-layered raw data into structured, study-ready packages and co-developing reproducible Python-based analytical workflows to decode disease mechanisms. Eager to apply this background to emerging fields such as cardiovascular disease biology, multi-modal target discovery, and precision medicine pipelines.
+      </p>
+    </section>
+
+    <section>
+      <h2>Core Competencies</h2>
+      <div class="competencies-grid">
+        <div class="comp-card">
+          <h3>Systems Biology</h3>
+          <p>Transcriptomics, Cardiovascular Pathophysiology Modeling, Cellular &amp; Molecular Biology</p>
+        </div>
+        <div class="comp-card">
+          <h3>Data Analysis</h3>
+          <p>Confocal Imaging &amp; Quantitative Image Analysis, Python Workflow Development, Multi-Modal Data Integration (FAIR standards)</p>
+        </div>
+        <div class="comp-card">
+          <h3>Social &amp; Leadership</h3>
+          <p>Global Interdisciplinary Collaboration, Communication &amp; Mentoring, Project Coordination &amp; Execution</p>
+        </div>
+        <div class="comp-card">
+          <h3>Personal</h3>
+          <p>Adaptive Problem Solving, Intellectual Curiosity, Proactive &amp; Detail Oriented</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Professional Experience</h2>
+
+      <div class="item">
+        <div class="item-header">
+          <div>
+            <span class="item-title">Postdoctoral Scientist / Doctoral Researcher</span> — <span class="item-org">Max Delbrück Center for Molecular Medicine (MDC)</span>
+          </div>
+          <span class="item-date">January 2019 – Present</span>
+        </div>
+        <div class="item-sub">Holger Gerhardt Lab • Berlin, Germany</div>
+        <ul>
+          <li>
+            Designed and led a multi-tiered, independent vascular research project; took end-to-end ownership of the experimental pipeline, defined project strategy, and adapted experimental direction based on emerging evidence, ensuring high data quality for publication.
+            <ul>
+              <li>Developed and validated advanced cell-based models for disease research and established reproducible functional and quantitative molecular readouts.</li>
+              <li>Correlated transcriptomic profiles with high-resolution confocal imagery across gene-depletion models; isolated mutation-specific endothelial behaviors to support therapeutic target identification and target maturation.</li>
+              <li>Executed statistical analysis of large-scale end-point and live imaging datasets; developed customized statistical scripts using AI.</li>
+              <li>Structured, indexed, and curated large-scale multi-scale datasets, ensuring strict data integrity, metadata standardization, and compliance with FAIR data documentation principles.</li>
+            </ul>
+          </li>
+          <li>
+            Coordinated 5 multidisciplinary collaborations across 5 labs in Europe and the United States to align scientific priorities, managing project timelines and optimizing data transfer.
+            <ul>
+              <li>Co-developed 3 reproducible Python-based image analysis workflows; optimized and standardized cellular spatial axis polarity, 2D cell migration, and 3D cell population trajectories statistical analyses.</li>
+              <li>Helped define experimental direction on a congenital heart disease project.</li>
+              <li>Contributed to development of a mathematical model of collective cell migration, evaluating parameters in the context of cell-autonomous and non-cell-autonomous behavior.</li>
+            </ul>
+          </li>
+          <li>Mentored and provided scientific and technical guidance to MD/PhD researchers on project design and methodologies developed during doctoral research, ensuring long-term retention of specialized protocols within the team.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <div>
+            <span class="item-title">Researcher</span> — <span class="item-org">Tel Aviv University</span>
+          </div>
+          <span class="item-date">October 2015 – July 2018</span>
+        </div>
+        <div class="item-sub">David Sprinzak Lab • Tel Aviv, Israel</div>
+        <ul>
+          <li>
